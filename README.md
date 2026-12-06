@@ -10,7 +10,7 @@
   <a href="https://github.com/VarunPrasad07"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/varunprasad07/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:varunprasad.eng@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://varun-porfolio-rwry.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a>
+  <a href="https://varun-porfolio-cml7.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a>
 </p>
 
 <p align="center">
@@ -64,10 +64,13 @@
 
 |PROJECT|TECH STACK|STATUS|
 |:---:|---|:---:|
-| **CPU Design** <br/>`RTL processor core` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
-| **AHB → APB Bridge** <br/>`AMBA protocol bridge` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
-| **Approximate MAC Unit** <br/>`ROBA multiplier (2016)` | <img src="https://img.shields.io/badge/Verilog-7C3AED?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
-| **Router 1×3** <br/>`address-based packet router` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[CPU Design](https://github.com/VarunPrasad07/CPU)** <br/>`RTL processor core` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[AHB → APB Bridge](https://github.com/VarunPrasad07/APB)** <br/>`AMBA protocol bridge` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[Approximate MAC Unit](https://github.com/VarunPrasad07/MAC_unit_for_image_processing_application)** <br/>`ROBA multiplier (2016)` | <img src="https://img.shields.io/badge/Verilog-7C3AED?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[Router 1×3](https://github.com/VarunPrasad07/Router-1X3)** <br/>`address-based packet router` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[Small SoC](https://github.com/VarunPrasad07/Small-SOC)** <br/>`CPU + peripherals + UVM-style TB` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[RTL to GDSII Flow](https://github.com/VarunPrasad07/RTL_Design-to-GDS-)** <br/>`Verilator, Yosys, OpenLane, OpenROAD` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
+| **[Peripheral IP Set](https://github.com/VarunPrasad07/UART_TX)** <br/>`UART, SPI, I2C, GPIO, PWM, Timer` | <img src="https://img.shields.io/badge/Verilog-00599C?style=flat-square" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
 | **Companion Robot** <br/>`PCB + firmware (ESP32)` | <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" height="22"/> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
 | **Spider Robot** <br/>`multi-servo platform` | <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="22"/> | <img src="https://img.shields.io/badge/DONE-7C3AED?style=flat-square" height="22"/> |
 
@@ -161,7 +164,7 @@
   <a href="https://github.com/VarunPrasad07"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/varunprasad07/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:varunssvk543@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://varun-porfolio-rwry.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a>
+  <a href="https://varun-porfolio-cml7.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a>
 </p>
 
 <p align="center">Always open to collaborations and new opportunities.</p>
